@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+cargo build --release
+time (
+    ./target/release/day1 day1/input.txt
+    ./target/release/day2 day2/input.txt
+    ./target/release/day3 day3/input.txt
+    ./target/release/day4 day4/input.txt
+    ./target/release/day5 day5/input.txt
+    ./target/release/day6 day6/input.txt
+    ./target/release/day7 day7/input.txt
+    ./target/release/day8 day8/input.txt
+    ./target/release/day9 day9/input.txt
+    ./target/release/day10 day10/input.txt
+    ./target/release/day11 day11/input.txt
+    ./target/release/day12 day12/input.txt
+)
